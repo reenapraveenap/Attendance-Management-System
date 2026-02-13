@@ -1,0 +1,227 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*-----header------*/
+.header {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    background-color: #033747;
+    justify-content: space-between;
+}
+
+.name {
+    font-family: sans-serif;
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: white;
+    padding: 0px 75px;
+    margin-top: 15px;
+}
+
+    .name::first-letter {
+        color: aqua;
+        font-size: 50px;
+    }
+
+.top_middle, .top_left {
+    list-style: none;
+    display: flex;
+    margin-top: 35px;
+}
+
+.top a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    padding: 0px 15px;
+}
+
+button {
+    padding: 7px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.top a:hover {
+    color: orange;
+}
+
+button:hover {
+    background-color: forestgreen;
+    color: white;
+    font-size: 15px;
+}
+/*--------section 1--------*/
+.section_1 {
+    background-image: url('../images/homeimage.png');
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    z-index: initial;
+    position: relative;
+}
+
+.content {
+    border: 1px solid rgb(181, 180, 195);
+    border-radius: 5px;
+    box-shadow: 0px 5px 20px rgb(181, 180, 195);
+    padding: 0px 50px;
+    width: 50%;
+    height: 200px;
+    margin-top: 200px;
+    margin-left: 80px;
+    position: absolute;
+}
+
+.c1 {
+    color: white;
+    font-size: 50px;
+    font-family: 'Curlz MT';
+    margin-top: 15px;
+}
+
+    .c1:hover {
+        color: deepskyblue;
+        transition: all 0.1s ease;
+        font-size: 55px;
+    }
+
+.c2 {
+    color: white;
+    font-size: 15px;
+    font-family: 'Times New Roman'
+}
+
+.c3 {
+    color: powderblue;
+    font-size: 15px;
+    font-family: 'Times New Roman'
+}
+/*------section 2------*/
+.about {
+    margin-top: 20px;
+    padding: 15px 400px;
+    background-color: #9ab5bd;
+    color: #033747;
+    margin: 50px 50px;
+    font-size: 25px;
+    position: relative;
+}
+
+.side {
+    display: flex;
+    border: 1px solid rgb(181, 180, 195);
+    border-radius: 5px;
+    box-shadow: 0px 5px 20px rgb(181, 180, 195);
+    width: 100%;
+    height: 300px;
+}
+
+.video {
+    margin-bottom: 800px;
+    margin-right: 10px;
+    display: block;
+    margin-left: 150px;
+}
+
+.w1 {
+    color: #8e5d20;
+    font-family: 'Javanese Text';
+    font-size: 35px;
+    margin-top: 30px;
+}
+
+.w2 {
+    color: black;
+    font-family: 'Matura MT Script Capitals';
+    font-size: 20px;
+}
+/*--------section 3-------*/
+.Review {
+    display: flex;
+    margin-top: 100px;
+}
+
+.Our-vision, .Our-Mission {
+    font-family: 'Segoe MDL2 Assets';
+    color: white;
+    background-color: #033747;
+    width: 40%;
+    height: 300px;
+    padding: 60px 100px;
+    margin-right: 100px;
+    border-radius: 20px;
+    justify-content: space-between;
+}
+
+    .Our-vision:hover {
+        margin-left: 160px;
+        background-color: rosybrown;
+        color: #0f163d
+    }
+
+    .Our-Mission:hover {
+        background-color: rosybrown;
+        color: #0f163d
+    }
+
+.v:hover {
+    color: #8e5d20;
+}
+/* --------footer-------*/
+.footer {
+    display: flex;
+    background-color: #033747;
+    color: white;
+    margin-top: 100px;
+    width: 100%;
+    height: 250px;
+}
+
+.f_head {
+    font-size: 25px;
+    font-family: 'Poor Richard';
+    margin-top: 100px;
+    padding: 0px 70px;
+}
+
+    .f_head:hover {
+        color: #986514;
+        transition: all 0.1s ease;
+        font-size: 30px;
+    }
+
+.f_right, .f_middle, .f_left {
+    padding: 20px 10px 0px 110px;
+    list-style: none;
+    margin-top: 40px;
+}
+
+.f2 {
+    display: flex;
+    flex-direction: column;
+}
+/*-----final------*/
+.published {
+    display: flex;
+    background-color: #033747;
+    color: white;
+    width: 100%;
+    height: 50px;
+}
+
+.pub {
+    padding: 0px 100px;
+    margin-top: 15px;
+}
+
+.pub1 {
+    margin-left: 500px;
+    margin-top: 15px;
+}

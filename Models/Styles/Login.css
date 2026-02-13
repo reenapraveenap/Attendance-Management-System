@@ -1,0 +1,123 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    min-height: 100vh;
+    background-color: white;
+    border: medium;
+    border-radius: 50px;
+}
+.boody {
+    background-image: url('../images/homeimage.png');
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    z-index: initial;
+    position: relative;
+}
+
+h1 {
+    color: #063940;
+    background-color: #c6e6e8;
+    mask-border-width: 100px;
+    font-size: 35px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    border-radius: 5px;
+}
+
+    h1::first-letter {
+        font-size: 150%;
+        color: deepskyblue;
+    }
+
+.container {
+    background-color: #F0FFFF;
+    width: 700px;
+    height:500px;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgb(47, 42, 42);
+    margin-left: 300px;
+    margin-top: 35px;
+    /*margin-right: 10px;*/
+}
+.txt {
+    background-color: whitesmoke;
+    width: 400px;
+    height:200px;
+    border-radius: 5px;
+    color: blue;
+    margin-left: 150px;
+    margin-top: 60px;
+    margin-bottom: 100px;
+    padding-bottom: 50px;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgb(112,128,144);
+    border: medium;
+}
+
+    .txt input {
+        width: 200px;
+        height: 20px;
+        padding:5px 5px;
+        border-radius:5px;
+        margin-top: 10px;
+        box-shadow:1px 2px 2px #808080;
+        border-color:none;
+    }
+
+.psd {
+    font-family: Verdana;
+    letter-spacing: 0.125em;
+}
+
+.b {
+    background-color:#063940;
+    width: 400px;
+    height: 20px;
+    border-radius: 5px;
+}
+
+.admin {
+    color:white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 15px;
+  
+}
+.login{
+    margin-top:30px;
+}
+
+.btn {
+    background-color: royalblue;
+    padding: 5px;
+    padding-left: 25px;
+    padding-right: 25px;
+    color: white;
+    margin-bottom: 5px;
+    margin-top: 20px;
+    font-weight: 200;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    display: block;
+    margin-left: 150px;
+}
+
+    .btn:hover {
+        background-color: forestgreen;
+    }
+
+.img {
+    margin-top: 80px;
+}

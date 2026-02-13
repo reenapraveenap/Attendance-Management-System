@@ -1,0 +1,434 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{BEA49C3E-E39F-45E2-B1AC-6CE60B824365}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AMS</RootNamespace>
+    <AssemblyName>AMS</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AngleSharp, Version=1.0.7.0, Culture=neutral, PublicKeyToken=e83494dcdc6d31ea, processorArchitecture=MSIL">
+      <HintPath>packages\AngleSharp.1.0.7\lib\net472\AngleSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Crypto, Version=1.8.9.0, Culture=neutral, PublicKeyToken=0e99375e54769942">
+      <HintPath>packages\BouncyCastle.1.8.9\lib\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.3, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\iTextSharp.5.5.13.3\lib\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp.xmlworker, Version=5.5.13.3, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itextsharp.xmlworker.5.5.13.3\lib\itextsharp.xmlworker.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.CodePages, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Encoding.CodePages.6.0.0\lib\net461\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\Images\Home.png" />
+    <Content Include="Global.asax" />
+    <Content Include="LetterGeneration.html" />
+    <Content Include="Models\Images\dashboard.png" />
+    <Content Include="Models\Images\homeimage.png" />
+    <Content Include="Models\Scripts\AdminDB_Attendance.js" />
+    <Content Include="Models\Scripts\AttendanceSheet.js" />
+    <Content Include="Models\Scripts\CDN.js" />
+    <Content Include="Models\Scripts\AdminDashboard.js" />
+    <Content Include="Models\Scripts\DashBoardMaster.js" />
+    <Content Include="Models\Scripts\filehandler.js" />
+    <Content Include="Models\Scripts\HolidayList.js" />
+    <Content Include="Models\Scripts\Login.js" />
+    <Content Include="Models\Scripts\OTPValidation.js" />
+    <Content Include="Models\Scripts\Registeration.js" />
+    <Content Include="Models\Scripts\RegisteredStaff.js" />
+    <Content Include="Models\Scripts\RegisteredStudentDB.js" />
+    <Content Include="Models\Scripts\slidedemo.js" />
+    <Content Include="Models\Scripts\StudentDashBoard.js" />
+    <Content Include="Models\Scripts\StudentDB_Master.js" />
+    <Content Include="Models\Scripts\StudentDB_MyProfile.js" />
+    <Content Include="Models\Scripts\StudentDB_TimeSheet.js" />
+    <Content Include="Models\Styles\AdminDashboard.css" />
+    <Content Include="Models\Styles\AdminDB_Attendance.css" />
+    <Content Include="Models\Styles\AdminDB_ContactUs.css" />
+    <Content Include="Models\Styles\AttendanceSheet.css" />
+    <Content Include="Models\Styles\DashBoard.css" />
+    <Content Include="Models\Styles\DashBoardMaster.css" />
+    <Content Include="Models\Styles\HolidayList.css" />
+    <Content Include="Models\Styles\Home.css" />
+    <Content Include="Models\Styles\JavaScript1.js" />
+    <Content Include="Models\Styles\Login.css" />
+    <Content Include="Models\Styles\Master.css" />
+    <Content Include="Models\Styles\OTPValidation.css" />
+    <Content Include="Models\Styles\Registeration.css" />
+    <Content Include="Models\Styles\RegisteredStaff.css" />
+    <Content Include="Models\Styles\RegiusteredStudentDB.css" />
+    <Content Include="Models\Styles\slidedemo.css" />
+    <Content Include="Models\Styles\StudentDB_ContactUs.css" />
+    <Content Include="Models\Styles\StudentDB_MyProfile.css" />
+    <Content Include="Models\Styles\StudentDB_TimeSheet.css" />
+    <Content Include="Models\Styles\StyleSheet1.css" />
+    <Content Include="Models\Video\Home.mp4" />
+    <Content Include="slidedemo.aspx" />
+    <Content Include="Views\AdminDashboard.aspx" />
+    <Content Include="Views\AdminDB_Attendance.aspx" />
+    <Content Include="Views\AdminDB_ContactUs.aspx" />
+    <Content Include="Views\AttendanceSheet.aspx" />
+    <Content Include="Views\DataEntryPage.aspx" />
+    <Content Include="Views\filehandler.aspx" />
+    <Content Include="Views\HolidayList.aspx" />
+    <Content Include="Views\Home.aspx" />
+    <Content Include="Views\LetterGeneration.aspx" />
+    <Content Include="Views\Login.aspx" />
+    <Content Include="Views\OTPvalidation.aspx" />
+    <Content Include="Views\RegisteredStaff.aspx" />
+    <Content Include="Views\RegisteredStudentDB.aspx" />
+    <Content Include="Views\Registration.aspx" />
+    <Content Include="Views\registrationdb1\registrationdb1.aspx" />
+    <Content Include="Views\StudentDashBoard.aspx" />
+    <Content Include="Views\StudentDB_ContactUs.aspx" />
+    <Content Include="Views\StudentDB_MyProfile.aspx" />
+    <Content Include="Views\StudentDB_TimeSheet.aspx" />
+    <Content Include="Views\StudentLetter.aspx" />
+    <Content Include="Views\venkat.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="WebForm1.aspx" />
+    <Content Include="webServices\Service.asmx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="slidedemo.aspx.cs">
+      <DependentUpon>slidedemo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="slidedemo.aspx.designer.cs">
+      <DependentUpon>slidedemo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AdminDashboard.aspx.cs">
+      <DependentUpon>AdminDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\AdminDashboard.aspx.designer.cs">
+      <DependentUpon>AdminDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AdminDB_Attendance.aspx.cs">
+      <DependentUpon>AdminDB_Attendance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\AdminDB_Attendance.aspx.designer.cs">
+      <DependentUpon>AdminDB_Attendance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AdminDB_ContactUs.aspx.cs">
+      <DependentUpon>AdminDB_ContactUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\AdminDB_ContactUs.aspx.designer.cs">
+      <DependentUpon>AdminDB_ContactUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AttendanceSheet.aspx.cs">
+      <DependentUpon>AttendanceSheet.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\AttendanceSheet.aspx.designer.cs">
+      <DependentUpon>AttendanceSheet.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\DashBoardMaster.Master.cs">
+      <DependentUpon>DashBoardMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\DashBoardMaster.Master.designer.cs">
+      <DependentUpon>DashBoardMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Views\HolidayList.aspx.cs">
+      <DependentUpon>HolidayList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\HolidayList.aspx.designer.cs">
+      <DependentUpon>HolidayList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LetterGeneration.aspx.cs">
+      <DependentUpon>LetterGeneration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\LetterGeneration.aspx.designer.cs">
+      <DependentUpon>LetterGeneration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\OTPvalidation.aspx.cs">
+      <DependentUpon>OTPvalidation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\OTPvalidation.aspx.designer.cs">
+      <DependentUpon>OTPvalidation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\RegisteredStaff.aspx.cs">
+      <DependentUpon>RegisteredStaff.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\RegisteredStaff.aspx.designer.cs">
+      <DependentUpon>RegisteredStaff.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\RegisteredStudentDB.aspx.cs">
+      <DependentUpon>RegisteredStudentDB.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\RegisteredStudentDB.aspx.designer.cs">
+      <DependentUpon>RegisteredStudentDB.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\registrationdb1\registrationdb1.aspx.cs">
+      <DependentUpon>registrationdb1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\registrationdb1\registrationdb1.aspx.designer.cs">
+      <DependentUpon>registrationdb1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\StudentDashBoard.aspx.cs">
+      <DependentUpon>StudentDashBoard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\StudentDashBoard.aspx.designer.cs">
+      <DependentUpon>StudentDashBoard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\StudentDashBoardMaster.Master.cs">
+      <DependentUpon>StudentDashBoardMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\StudentDashBoardMaster.Master.designer.cs">
+      <DependentUpon>StudentDashBoardMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Views\StudentDB_ContactUs.aspx.cs">
+      <DependentUpon>StudentDB_ContactUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\StudentDB_ContactUs.aspx.designer.cs">
+      <DependentUpon>StudentDB_ContactUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\StudentDB_MyProfile.aspx.cs">
+      <DependentUpon>StudentDB_MyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\StudentDB_MyProfile.aspx.designer.cs">
+      <DependentUpon>StudentDB_MyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\StudentDB_TimeSheet.aspx.cs">
+      <DependentUpon>StudentDB_TimeSheet.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\StudentDB_TimeSheet.aspx.designer.cs">
+      <DependentUpon>StudentDB_TimeSheet.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\StudentLetter.aspx.cs">
+      <DependentUpon>StudentLetter.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\StudentLetter.aspx.designer.cs">
+      <DependentUpon>StudentLetter.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\venkat.aspx.cs">
+      <DependentUpon>venkat.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\venkat.aspx.designer.cs">
+      <DependentUpon>venkat.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm1.aspx.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm1.aspx.designer.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="webServices\Service.asmx.cs">
+      <DependentUpon>Service.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Content Include="Models\Styles\DataEntryPage.css" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Utilities\Exceptions.cs" />
+    <Compile Include="Views\DataEntryPage.aspx.cs">
+      <DependentUpon>DataEntryPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\DataEntryPage.aspx.designer.cs">
+      <DependentUpon>DataEntryPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\filehandler.aspx.cs">
+      <DependentUpon>filehandler.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\filehandler.aspx.designer.cs">
+      <DependentUpon>filehandler.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Handler1.ashx.cs">
+      <DependentUpon>Handler1.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MasterPage.Master.cs">
+      <DependentUpon>MasterPage.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\MasterPage.Master.designer.cs">
+      <DependentUpon>MasterPage.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Registration.aspx.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Views\Registration.aspx.designer.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <Content Include="Views\MasterPage.Master" />
+    <Content Include="Views\Handler1.ashx" />
+    <Content Include="Views\DashBoardMaster.Master" />
+    <Content Include="Views\StudentDashBoardMaster.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\AMSBAL\AMSBAL.csproj">
+      <Project>{2cb44599-33ce-45a7-8457-dbf69bb0b78a}</Project>
+      <Name>AMSBAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AMSDAL\AMSDAL.csproj">
+      <Project>{0930bc7c-5ace-47ca-a190-15a79a95a126}</Project>
+      <Name>AMSDAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>52302</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:52302/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

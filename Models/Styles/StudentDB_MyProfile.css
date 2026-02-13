@@ -1,0 +1,66 @@
+﻿.container {
+    width: 60%;
+    position: relative;
+    left: 400px;
+    border-radius:10px;
+    box-shadow:5px 5px 10px 5px rgb(167, 191, 191);
+}
+
+.side {
+    display: flex;
+}
+
+.right {
+    margin-left: 100px;
+    color: #08333d;
+}
+
+.left {
+    margin-left: 100px;
+    margin-bottom:80px;
+}
+
+.label {
+    margin-top: 50px;
+    font-size: 20px;
+    color: #0d3655;
+}
+
+.ddl {
+    background-color: #d1f1e9;
+    padding: 5px 20px;
+    position: relative;
+    left: 250px;
+    top: 80px;
+    border-radius: 3px;
+}
+
+legend {
+    background-color: #022624;
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    border-start-start-radius: 10px;
+    border-end-end-radius: 10px;
+    margin-left: 300px;
+}
+
+fieldset {
+    border-color: #0d3655;
+    color: #d1f1e9;
+   /* background-color: #d1f1e9;*/
+   background-color:#d4eef1;
+    margin-top: 70px;
+}
+
+
+/*.nametxt {
+    background-color: #d1f1e9;
+    padding: 5px 20px;
+    position: relative;
+    left: 200px;
+    top: 40px;
+    border-radius: 3px;
+}
+*/
+

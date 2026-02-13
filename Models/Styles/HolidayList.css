@@ -1,0 +1,65 @@
+﻿
+#ListOfHolidays {
+    width: 50%;
+    font-size: 20px;
+   /*  position: relative;
+    display: center;
+    top:100px;
+    right: 200px;*/
+  /*  float: left !important;*/
+}
+
+.summary {
+    margin-left: 200px;
+    color: #2133bd;
+    margin-left: 350px;
+    font-size: 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.datatable {
+    width: 65%;
+    margin-left:400px;
+    transition: left 0.3s ease;
+    position: relative;
+}
+
+#ListOfHolidays_wrapper {
+    width: 100%; /* Set the desired width */
+    position: relative;
+    left: 50px;
+    margin: 0 auto; /* Center the DataTable */
+}
+
+#ListOfHolidays thead {
+    background-color: #007BFF;
+    color: #fff;
+    text-align: center;
+    padding: 0px 10px;
+}
+
+#ListOfHolidays th {
+    height: 50px; /* Set the desired height for the table header */
+    text-align: center;
+    padding: 10px;
+}
+
+
+#ListOfHolidays tbody tr:nth-child(even) {
+    background-color: #d1e9ed;
+}
+
+#ListOfHolidays tbody tr:nth-child(odd) {
+    background-color: #e9f8f8;
+}
+
+#ListOfHolidays th, #ListOfStudent td {
+    text-align: center;
+    padding: 10px;
+}
+
+/*#ListOfHolidays tbody tr:hover {
+    background-color: #0a511d;
+    color: white;
+}*/

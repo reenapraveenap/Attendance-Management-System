@@ -1,0 +1,447 @@
+﻿* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "poppins",sans-serif;
+}
+
+/*body {
+    min-height: 100%;
+    background-image: url('../images/screenshot (5).png');
+    background-repeat:none;
+    background-size: cover;
+}*/
+/*video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:90%;
+    height:100%;
+    object-fit:cover;
+    opacity:1;
+    z-index:-1;
+    margin-right:100px;
+    margin-left:300px;
+    margin-bottom:500px;
+
+}
+*/
+
+nav {
+    height: 110px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #033747;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 0 1px rgba(0,0,0,0.1);
+    margin: 0 auto;
+}
+
+    nav .logo {
+        display: flex;
+        background-image: url('file:///C:\Users\P.Reena Praveena\Downloads\h3.webp');
+        align-items: center;
+        margin: 0 24px;
+    }
+
+.logo-name::first-letter {
+    font-size: 150%;
+    color: deepskyblue;
+}
+
+.logo .menu-btn {
+    font-size: 24px;
+    color: blue;
+    /* margin-right: 24px;*/
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 40px;
+    margin-left: 15px;
+}
+
+.logo .logo-name {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    position:fixed;
+}
+
+.logo-name-h {
+    color: #033747;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+    .logo-name-h:hover {
+        color: blue;
+    }
+
+
+.getStarted-btn {
+    font-size: 16px;
+    font-weight: bold;
+    background-color: darkolivegreen;
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 0 24px;
+    margin-top: 30px;
+    padding: 15px 15px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    transition: all 0.2s ease;
+    position: fixed;
+    right: 50px;
+}
+
+/*nav .getStarted-btn:hover {
+    scale: 1.05;
+}
+
+nav .getStarted-btn:active {
+    Scale: 0.95s;
+}
+*/
+/*nav .sidebar {
+    height: 100%;
+    width: 320px;
+    position: fixed;
+    top: 20px;
+    padding: 20px 0;
+    background-color: #F0FFFF;
+    box-shadow: 0 5px 10px #707070;
+    transition: all 0.4s ease;
+    position: fixed;
+    left: 20px;
+    
+     left: -100%;
+}*/
+.sidebar {
+    width: 70px;
+    height: 800px;
+    background: #033747;
+    transition-property: width;
+    transition-duration: 2s;
+    position: fixed;
+    left: 2px;
+}
+
+    .sidebar:hover {
+        width: 300px;
+    }
+
+nav .display .sidebar {
+    left: 0;
+}
+
+.sidebar-content {
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 20px;
+}
+
+    .sidebar-content li {
+        list-style: none;
+    }
+
+    .sidebar-content a {
+        display: flex;
+        align-items: center;
+        margin: 20px 0;
+        padding: 14px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+    }
+
+        .sidebar-content a:hover {
+            background-color: powderblue;
+        }
+
+    .sidebar-content i {
+        font-size: 20px;
+        /* color: #707070;*/
+        color: white;
+        margin-right: 25px;
+    }
+    /*   .sidebar-content i:hover{
+        backface-visibility:hidden;
+    }*/
+
+    .sidebar-content .link {
+        font-size: 16px;
+        /*color: #707070;*/
+        color: white;
+        font-weight: 400;
+    }
+
+    .sidebar-content a:hover i, .sidebar-content a:hover .link {
+        color: #011024
+    }
+/* -----------All records summary---------*/
+
+.all_Records, .all_Records1 {
+    display: flex;
+    width: 1000px;
+    height: 200px;
+    margin-left: 500px;
+    margin-top: 200px;
+    margin-right: 100px;
+    color: white;
+    font-size: 13px;
+}
+
+.all_Records1 {
+    display: flex;
+    width: 60%;
+    height: 250px;
+    margin-left: 500px;
+    margin-top: 50px;
+    margin-right: 100px;
+    color: white;
+}
+
+.side1 {
+    background-color: darkolivegreen;
+    width: 500px;
+    margin-right: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(49, 43, 43, 0.90);
+}
+
+.side2 {
+    background-color: #570753;
+    width: 500px;
+    margin-right: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(49, 43, 43, 0.90);
+}
+
+.side3 {
+    background-color: #67350b;
+    width: 400px;
+    margin-right: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(49, 43, 43, 0.90);
+}
+
+.side4 {
+    background-color: #0d4c4e;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(49, 43, 43, 0.90);
+}
+
+.side1:hover {
+    background-color: #92cc84;
+    transition: all 0.5s ease;
+    color: black;
+}
+
+.side2:hover {
+    background-color: #ddb3d6;
+    color: black;
+}
+
+.side3:hover {
+    background-color: #f8bc7b;
+    color: black;
+}
+
+.side4:hover {
+    background-color: #74a1b0;
+    color: black;
+}
+
+.s1 {
+    color: white;
+    font-family: 'Microsoft Sans Serif';
+    font-size: 20px;
+    padding: 20px 60px 10px;
+}
+
+.s3 {
+    color: white;
+    font-family: 'Microsoft Sans Serif';
+    font-size: 15px;
+    padding: 5px 60px 10px;
+}
+
+.s1:hover {
+    color: black;
+}
+
+.s2 {
+    font-size: 20px;
+    padding: 20px 60px 10px;
+}
+
+.s4 {
+    font-size: 20px;
+    padding: 20px 60px 10px;
+}
+
+.flex {
+    display: flex;
+}
+
+.mi {
+    color: white;
+    font-family: sans-serif;
+    text-decoration: none;
+    font-display: block;
+    padding: 4px 120px;
+    width: 90%;
+    height: 10px;
+    box-shadow: 5px 5px 30px rgb(49, 43, 43, 0.90);
+    position: relative;
+    top: 26px;
+}
+
+.mi1 {
+    position: absolute;
+    color: white;
+    font-family: sans-serif;
+    text-decoration: none;
+    font-display: block;
+    padding: 4px 120px;
+    width: 90%;
+    position: relative;
+    top: 75px;
+    height: 10px;
+    box-shadow: 5px 5px 30px rgb(49, 43, 43, 0.5);
+}
+
+    .mi1:hover {
+        color: black;
+    }
+
+.l1 {
+    font-size: 20px;
+    margin-left: 180px;
+    position: relative;
+    top: 58px;
+    cursor: pointer;
+}
+
+.l1_1 {
+    font-size: 20px;
+    cursor: pointer;
+    position: relative;
+    top: 9px;
+    left: 180px;
+}
+/* --------footer-------*/
+.footer {
+    display: flex;
+    background-color: #033747;
+    color: white;
+    margin-top: 100px;
+    width: 78%;
+    height: 250px;
+    margin-left: 300px;
+}
+
+.f_head {
+    font-size: 25px;
+    font-family: 'Poor Richard';
+    margin-top: 100px;
+    padding: 0px 70px;
+}
+
+    .f_head:hover {
+        color: #986514;
+        transition: all 0.1s ease;
+        font-size: 30px;
+    }
+
+.f_right, .f_middle, .f_left {
+    padding: 20px 10px 0px 110px;
+    list-style: none;
+    margin-top: 40px;
+}
+
+.f2 {
+    display: flex;
+    flex-direction: column;
+}
+/*------hidden-------*/
+.section {
+    background-image: url('../images/dashboard.png');
+    width: 900px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+    left: 250px;
+    border-radius: 15px;
+    display: none;
+    transform: translate(-50%, -50%);
+    margin-left:800px;
+    margin-top:350px;
+  
+}
+
+.w {
+    color: white;
+    padding: 50px 100px;
+  /*  margin-top: 100px;*/
+}
+
+.aim1 {
+    color: powderblue;
+    font-family: 'Microsoft Sans Serif';
+    font-size: 30px;
+    margin-left: 70px;
+}
+
+.aim2 {
+    color: powderblue;
+    font-family:Britannic;
+    font-size: 30px;
+    margin-left: 100px;
+}
+.aim3 {
+    color: #b07e09;
+    font-family:cursive;
+    font-size: 40px;
+    margin-left: 70px;
+}
+.close{
+    color:white;
+    font-size:30px;
+    margin-left:875px;
+    cursor:pointer;
+}
+.S{
+    color:yellow;
+    font-family:'Times New Roman', Times, serif;
+    font-size:30px;
+}
+/*-----final------*/
+.published {
+    display: flex;
+    background-color: #033747;
+    color: white;
+    width: 78%;
+    height: 100px;
+    margin-left: 300px;
+}
+
+.pub {
+    padding: 0px 100px;
+    margin-top: 50px;
+}
+
+.pub1 {
+    margin-left: 400px;
+    margin-top: 50px;
+}

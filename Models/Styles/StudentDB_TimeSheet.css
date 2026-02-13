@@ -1,0 +1,113 @@
+﻿#calendar {
+    width: 600px;
+    height: 500px;
+    margin: 20px auto;
+    margin-left: 400px;
+    font-size: 30px;
+    position: relative;
+    top: 20px;
+    box-shadow: 15px 5px 20px 10px #ccc;
+    border-color: darkred;
+}
+
+
+.ui-datepicker {
+    font-size: 44px !important;
+}
+
+.ui-datepicker-header {
+    background-color: #041e48 !important;
+    color: #ecf0f1 !important;
+    padding: 0.5em;
+}
+
+.ui-datepicker-title {
+    color: white;
+    font-size: 30px !important;
+    padding: 30px;
+}
+
+.ui-datepicker-prev, .ui-datepicker-next {
+    background-color: #3498db;
+    color: white;
+    border: 1px solid #2980b9;
+}
+
+.ui-datepicker-calendar th {
+    padding: 0.5em; /* Adjust padding */
+    font-size: 17px !important;
+}
+
+.ui-datepicker-header .ui-datepicker-prev:hover, {
+    background-color: #1d9010;
+    color: black;
+}
+
+.ui-datepicker-header .ui-datepicker-next:hover {
+    background-color: #1d9010;
+    font-size: 17px !important;
+    padding: 30px !important;
+}
+
+.ui-datepicker-calendar {
+    border: 7px solid #3498db;
+    /* font-size: 17px !important;
+    padding: 30px !important;*/
+}
+
+
+    .ui-datepicker-calendar .ui-datepicker-week-end a {
+        color: darkred;
+        font-size: 17px !important;
+        padding: 20px !important;
+    }
+
+    .ui-datepicker-calendar .ui-datepicker-saturday a {
+        color: black !important;
+        font-size: 17px !important;
+        padding: 20px !important;
+    }
+
+    .ui-datepicker-calendar tbody tr:nth-child(n+2):not(.ui-datepicker-week-end) a {
+        padding: 20px !important;
+        font-size: 17px;
+    }
+
+.ui-datepicker-other-month a {
+    padding: 10px !important;  Decrease padding 
+    color: gray;
+}
+
+.ui-datepicker-today {
+    background-color: #3498db;
+    font-weight: bold;
+}
+.highlight-selected-date {
+    background-color: #4CAF50; 
+    color: #fff; 
+    font-weight: bold; 
+}
+/*.highlight-previous-date {
+    background-color: darkred;  Blue color for previous dates, adjust as needed 
+    color: #fff;  Text color, adjust as needed 
+    font-weight: bold;  Optionally make the text bold 
+}*/
+/*.ui-datepicker-calendar .highlight-selected-date a {
+    background-color: #4CAF50;
+    color: #fff;
+    font-weight: bold;
+}*/
+
+.ui-datepicker-calendar .highlight-selected-date {
+    background-color: forestgreen !important;
+    color: white; 
+}
+.ui-datepicker-unselectable {
+    font-size: 17px !important;
+    padding: 24px !important;
+}
+.highlight-selected-date {
+    background-color: red; /* Change this to the desired color */
+    color: #fff;
+    font-weight: bold;
+}

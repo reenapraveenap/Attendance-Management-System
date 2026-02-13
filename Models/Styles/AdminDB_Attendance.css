@@ -1,0 +1,129 @@
+﻿
+.button_container {
+    width: 30%;
+    height: 300px;
+    position: relative;
+    left: 350px;
+    background-color: #d1f3f1;
+    top: 150px;
+    padding: 10px 15px;
+    border-radius: 3px;
+    box-shadow: 5px 10px 10px rgb(216, 219, 218);
+}
+
+#btnRelease {
+    position: relative;
+    left: 110px;
+    background-color: #094f69;
+    color: white;
+    top: 70px;
+    padding: 10px 15px;
+    border-radius: 3px;
+}
+
+.m {
+    color: #094f69;
+    text-align: center;
+    margin-top: 30px;
+}
+
+#calendar {
+    width: 500px;
+    margin: 20px auto;
+    margin-left: 800px;
+    font-size: 22px;
+    position: relative;
+    bottom: 270px;
+    box-shadow:15px 5px 20px 10px #ccc ;
+    border-color:darkred;
+}
+
+.ui-datepicker {
+    font-size: 30px !important;
+}
+
+.ui-datepicker-header {
+    background-color: #041e48 !important;
+    color: #ecf0f1 !important;
+    padding: 0.5em;
+}
+
+.ui-datepicker-title {
+    color: white;
+    font-size: 30px !important;
+    padding: 30px;
+}
+
+.ui-datepicker-prev, .ui-datepicker-next {
+    background-color: #3498db;
+    color: white;
+    border: 1px solid #2980b9;
+}
+
+.ui-datepicker-calendar th {
+    padding: 0.5em; /* Adjust padding */
+    font-size: 17px !important;
+}
+
+.ui-datepicker-header .ui-datepicker-prev:hover, {
+    background-color: #1d9010;
+    color: black;
+}
+
+.ui-datepicker-header .ui-datepicker-next:hover {
+    background-color: #1d9010;
+    font-size: 17px !important;
+    padding: 30px !important;
+}
+
+.ui-datepicker-calendar {
+    border: 7px solid #3498db;
+    /* font-size: 17px !important;
+    padding: 30px !important;*/
+}
+
+
+    .ui-datepicker-calendar .ui-datepicker-week-end a {
+        color: darkred;
+        font-size: 17px !important;
+        padding: 20px !important;
+    }
+
+    .ui-datepicker-calendar .ui-datepicker-saturday a {
+        color: black !important;
+        font-size: 17px !important;
+        padding: 20px !important;
+    }
+
+    .ui-datepicker-calendar tbody tr:nth-child(n+2):not(.ui-datepicker-week-end) a {
+        padding: 20px !important;
+        font-size: 17px;
+    }
+
+.ui-datepicker-other-month a {
+    padding: 10px !important;
+    color: gray;
+}
+
+.ui-datepicker-today {
+    background-color: #3498db;
+    font-weight: bold;
+}
+.ui-datepicker-sunday {
+    background-color: #f00; /* Red background for Sundays */
+    color: #fff; /* White text color */
+}
+
+.ui-datepicker-calendar .highlight-month {
+    background-color: forestgreen; /* Green background for highlighted days */
+    color: forestgreen; /* White text color, adjust as needed */
+}
+
+
+.ui-datepicker-other-month {
+    opacity: 0.5; /* Reduce opacity for days in other months */
+    color: #888; /* Gray text color */
+}
+
+
+

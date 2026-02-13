@@ -1,0 +1,55 @@
+﻿.summary {
+    margin-left: 200px;
+    color: #2133bd;
+    margin-left: 400px;
+    font-size: 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.studentdatatable {
+    width: 60%;
+    margin: 0 auto;
+    transition: left 0.3s ease;
+    position:relative;
+}
+
+#ListOfStudent_wrapper {
+    width: 100%; /* Set the desired width */
+    position: relative;
+    left: 50px;
+    margin: 0 auto; /* Center the DataTable */
+}
+/*#ListOfStaff th {
+    color: #05352f;
+}*/
+#ListOfStudent thead {
+    background-color: #007BFF;
+    color: #fff;
+    text-align: center;
+    padding: 0px 10px;
+}
+
+#ListOfStudent th {
+    height: 50px; /* Set the desired height for the table header */
+    text-align: center;
+    padding: 10px;
+}
+
+
+#ListOfStudent tbody tr:nth-child(even) {
+    background-color: #d1e9ed;
+}
+
+#ListOfStudent tbody tr:nth-child(odd) {
+    background-color: #e9f8f8;
+}
+
+#ListOfStudent th, #ListOfStudent td {
+    text-align: center;
+    padding: 10px;
+}
+
+#ListOfStudent tbody tr:hover {
+    background-color: #0a511d;
+    color: white;
+}

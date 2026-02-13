@@ -1,0 +1,85 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="AMS.Views.MasterPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link href="../Models/Styles/Master.css" rel="stylesheet" />
+</head>
+<body>
+  
+        <div>
+            <%--------header-----%>
+            <div class="header">
+                <div class="name">
+                    <p>Attendance Mangement System</p>
+                </div>
+                <ul class="top_middle">
+                    <li class="top"><a href="#">Home</a></li>
+                    <li class="top"><a href="#">About</a></li>
+                    <li class="top"><a href="#">Contact Us</a></li>
+                </ul>
+                <ul class="top_left">
+                    <li class="top">
+                        <button type="button"><a href="RegisterationForm.aspx" style="color: black;">Sign up</a></button></li>
+                    <li class="top">
+                        <button type="button"><a href="Login.aspx" style="color: black;">Login</a></button></li>
+                </ul>
+                <%--    ----------%>
+            </div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+                    <section class="section_3">
+                <div class="footer">
+                    <div class="f_head">
+                        <h2>Attendance</h2>
+                    </div>
+                    <ul class="f_right">
+                        <li class="f2">
+                            <h2>The University</h2>
+                        </li>
+                        <li class="f1">Academic schools</li>
+                        <li class="f1">Technology</li>
+                        <li class="f1">Careers</li>
+                        <li class="f1">About us</li>
+                    </ul>
+                    <ul class="f_middle">
+                        <li class="f2">
+                            <h2>Our facilities</h2>
+                        </li>
+                        <li class="f1">Libraries</li>
+                        <li class="f1">Conferences</li>
+                        <li class="f1">Contact Us</li>
+                        <li class="f1">Research Equipment</li>
+                        <li class="f1">Privacy Policy</li>
+                        <li class="f1">Terms of Services</li>
+                    </ul>
+                    <ul class="f_left">
+                        <li class="f2">
+                            <h2>Attendance</h2>
+                        </li>
+                        <li class="f1">Time and Attendance</li>
+                        <li class="f1">Time off Management</li>
+                        <li class="f1">Biometric vs App Attendance</li>
+                        <li class="f1">Time Clock App for small business</li>
+                        <li class="f1">Public information</li>
+                    </ul>
+                </div>
+            </section>
+            <%-------final-------%>
+            <div class="published">
+                <div class="pub">
+                    <p>2023 Attendance Mangement System. All rights reserved</p>
+                </div>
+                <div class="pub1">
+                    <p>Contact: info@prp.com</p>
+                </div>
+            </div>
+
+        </div>
+  
+</body>
+</html>

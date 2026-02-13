@@ -1,0 +1,7 @@
+﻿#content {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background-color: #ccc;
+    transition: left 0.3s ease; /* Add transition for smooth sliding effect */
+}

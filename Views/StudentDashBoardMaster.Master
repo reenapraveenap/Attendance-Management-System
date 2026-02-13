@@ -1,0 +1,174 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="StudentDashBoardMaster.master.cs" Inherits="AMS.Views.StudentDashBoardMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+
+    <style>
+        .logoutbtn{
+            font-size:17px;
+            background-color:#033747;
+            color:white;
+        }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <script src="../Models/Scripts/CDN.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.24/css/jquery.dataTables.css"/>
+    <script type="text/javascript" charset="utf8" src="https://cdn.datatables.net/1.10.24/js/jquery.dataTables.js"></script>
+    <%-- ----CALENDER-------%>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+    <script src="js/jquery-ui-datepicker.min.js"></script>
+    <%-------------%>
+
+    <script src="../Models/Scripts/AdminDashboard.js"></script>
+    <script src="../Models/Scripts/DashBoardMaster.js"></script>
+
+    <link href="../Models/Styles/DashBoardMaster.css" rel="stylesheet" />
+    <!-- Boxicons CSS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet' />
+    <script src="../Models/Scripts/StudentDashBoard.js"></script>
+    <script src="../Models/Scripts/StudentDB_Master.js"></script>
+
+</head>
+<body>
+    <form runat="server">
+        <%-------------------header------------------%>
+        <nav>
+            <div class="logo1">
+                <span class="logo-name-h">Student Panel</span>
+            </div>
+            <div class="menu">
+                <i class='bx bx-menu menu-btn' id="menuButton" onclick="return Validate()"></i>
+            </div>
+            <div class="logo">
+                <%-- <i class='bx bx-menu menu-btn'></i>--%>
+                <span class="logo-name">Attendance Management System</span>
+            </div>
+
+            <i id="account" class='bx bxs-user-account'></i>
+            <asp:Label runat="server" ID="user"></asp:Label>
+            <%-- <a href="StudentDashBoard.aspx" class="getStarted-btn">Back</a>--%>
+
+            <div class="sidebar">
+
+                <div class="sidebar-content">
+                    <ul>
+                        <li>
+                            <a href="StudentDashBoard.aspx"><%--onclick="return submit()"--%>
+                                <i class='bx bxs-dashboard'></i>
+                                <span id="btn_db" class="link">DashBoard</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="StudentDB_MyProfile.aspx">
+                                <i class='bx bxs-report'></i>
+                                <span class="link">My Profile</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="StudentDB_TimeSheet.aspx">
+                                <i class='bx bx-male-female'></i>
+                                <span class="link">Time Sheet</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="HolidayList.aspx">
+                                <i class='bx bxs-user'></i>
+                                <span class="link">Holiday List</span>
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="StudentLetter.aspx">
+                                <i class='bx bxs-report'></i>
+                                <span class="link">Attendance Report</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="StudentDB_ContactUs.aspx">
+                                <i class='bx bxs-phone'></i>
+                                <span class="link">Contact us</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a runat="server" href="#" id="btnLogOut">
+                                <i class='bx bx-log-out'></i>
+                                <asp:Button ID="Button1" OnClick="btnlogout_Click" runat="server" Text="Log Out" CssClass="logoutbtn" />
+
+                                <%-- <span class="link">Log Out</span>--%>
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+
+        </nav>
+
+
+
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+
+        <%-- -------------footer------------%>
+        <section class="section_3" style="margin-top: 1000px">
+            <div class="footer">
+                <div class="f_head">
+                    <h2>Attendance</h2>
+                </div>
+                <ul class="f_right">
+                    <li class="f2">
+                        <h2>The University</h2>
+                    </li>
+                    <li class="f1">Academic schools</li>
+                    <li class="f1">Technology</li>
+                    <li class="f1">Careers</li>
+                    <li class="f1">About us</li>
+                </ul>
+                <ul class="f_middle">
+                    <li class="f2">
+                        <h2>Our facilities</h2>
+                    </li>
+                    <li class="f1">Libraries</li>
+                    <li class="f1">Conferences</li>
+                    <li class="f1">Contact Us</li>
+                    <li class="f1">Research Equipment</li>
+                    <li class="f1">Privacy Policy</li>
+                    <li class="f1">Terms of Services</li>
+                </ul>
+                <ul class="f_left">
+                    <li class="f2">
+                        <h2>Attendance</h2>
+                    </li>
+                    <li class="f1">Time and Attendance</li>
+                    <li class="f1">Time off Management</li>
+                    <li class="f1">Biometric vs App Attendance</li>
+                    <li class="f1">Time Clock App for small business</li>
+                    <li class="f1">Public information</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <%-------final-------%>
+        <div class="published">
+            <div class="pub">
+                <p>2023 Attendance Mangement System. All rights reserved</p>
+            </div>
+            <div class="pub1">
+                <p>Contact: info@prp.com</p>
+            </div>
+        </div>
+
+    </form>
+</body>
+</html>
